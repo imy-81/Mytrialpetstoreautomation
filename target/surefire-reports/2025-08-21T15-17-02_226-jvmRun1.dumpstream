@@ -1,0 +1,3 @@
+# Created at 2025-08-21T15:17:04.201
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[1.610s][warning][jfr] Could not access .jfc-files in D:\imys java workplace\java workplace\Mytrialpetstoreautomation\lib\jfr, D:\imys java workplace\java workplace\Mytrialpetstoreautomation\lib\jfr'.
+

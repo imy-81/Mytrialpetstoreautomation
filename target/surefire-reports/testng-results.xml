@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-21T15:17:03 EDT" name="MypetSuite" finished-at="2025-08-21T15:17:06 EDT" duration-ms="3511">
+    <groups>
+    </groups>
+    <test started-at="2025-08-21T15:17:03 EDT" name="MypetTest" finished-at="2025-08-21T15:17:06 EDT" duration-ms="3511">
+      <class name="api.testcases.Usertestcase">
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.testcases.Usertestcase@145f66e3]" started-at="2025-08-21T15:17:03 EDT" name="setup" finished-at="2025-08-21T15:17:04 EDT" duration-ms="708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testpostuser()[pri:1, instance:api.testcases.Usertestcase@145f66e3]" started-at="2025-08-21T15:17:04 EDT" name="testpostuser" finished-at="2025-08-21T15:17:06 EDT" duration-ms="1995" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testpostuser -->
+        <test-method signature="testgetuser()[pri:2, instance:api.testcases.Usertestcase@145f66e3]" started-at="2025-08-21T15:17:06 EDT" name="testgetuser" finished-at="2025-08-21T15:17:06 EDT" duration-ms="213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testgetuser -->
+        <test-method signature="updatetestuser()[pri:3, instance:api.testcases.Usertestcase@145f66e3]" started-at="2025-08-21T15:17:06 EDT" name="updatetestuser" finished-at="2025-08-21T15:17:06 EDT" duration-ms="381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updatetestuser -->
+      </class> <!-- api.testcases.Usertestcase -->
+    </test> <!-- MypetTest -->
+  </suite> <!-- MypetSuite -->
+</testng-results>
